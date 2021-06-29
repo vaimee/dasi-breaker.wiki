@@ -5,18 +5,23 @@ Discussion and report on NGSI-LD
 
 **The ideal solution would be to change the storage from Postgres (SQL) to SEPA (SPARQL)**
 
-**JdbcTemplate**
+**JdbcTemplate ==> DAO**
+* eu.neclab.ngsildbroker.storagemanager.config
+* * JdbcConfig.java
+
+**WRITE**
+* eu.neclab.ngsildbroker.entityhandler.services
+* eu.neclab.ngsildbroker.storagemanager.repository
+* * **StorageWriterDAO.java**
+
+**READ**
+* eu.neclab.ngsildbroker.storagemanager.repository
+* * **EntityStorageReaderDAO.java**
 * eu.neclab.ngsildbroker.commons.storage
-* * StorageReaderDAO.java
+* * **StorageReaderDAO.java**
 * eu.neclab.ngsildbroker.entityhandler.services
 * * EntityInfoDAO.java
-* * StorageWriterDAO.java
 * eu.neclab.ngsildbroker.subscriptionmanager.service
 * * SubscriptionInfoDAO.java
 * eu.neclab.ngsildbroker.historymanager.repository
 * * HistoryDAO.java
-* eu.neclab.ngsildbroker.storagemanager.config
-* * JdbcConfig.java
-* eu.neclab.ngsildbroker.storagemanager.repository
-* * EntityStorageReaderDAO.java
-* * StorageWriterDAO.java
