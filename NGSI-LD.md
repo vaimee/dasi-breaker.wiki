@@ -6,6 +6,7 @@ Discussion and report on NGSI-LD
 **The ideal solution would be to change the storage from Postgres (SQL) to SEPA (SPARQL)**
 
 **JdbcTemplate**
+
 ./Commons/src/main/java/eu/neclab/ngsildbroker/commons/storage/StorageReaderDAO.java
 ./Commons/src/main/java/eu/neclab/ngsildbroker/commons/storage/dasibreaker/StorageReaderDAO_test.java
 ./Commons/src/main/java/eu/neclab/ngsildbroker/commons/storage/dasibreaker/StorageReaderDAOsql.java
