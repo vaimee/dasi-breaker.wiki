@@ -11,7 +11,7 @@ Discussion and report on NGSI-LD
 
 **WRITE**
 * eu.neclab.ngsildbroker.entityhandler.services
-* eu.neclab.ngsildbroker.storagemanager.repository
+* _eu.neclab.ngsildbroker.storagemanager.repository_
 * * **StorageWriterDAO.java**
 
 **READ**
