@@ -6,14 +6,12 @@ Discussion and report on NGSI-LD
 **The ideal solution would be to change the storage from Postgres (SQL) to SEPA (SPARQL)**
 
 **JdbcTemplate**
-
-./Commons/src/main/java/eu/neclab/ngsildbroker/commons/storage/StorageReaderDAO.java
-./Commons/src/main/java/eu/neclab/ngsildbroker/commons/storage/dasibreaker/StorageReaderDAO_test.java
-./Commons/src/main/java/eu/neclab/ngsildbroker/commons/storage/dasibreaker/StorageReaderDAOsql.java
-./Core/EntityManager/src/main/java/eu/neclab/ngsildbroker/entityhandler/services/EntityInfoDAO.java
-./Core/EntityManager/src/main/java/eu/neclab/ngsildbroker/entityhandler/services/StorageWriterDAO.java
-./Core/SubscriptionManager/src/main/java/eu/neclab/ngsildbroker/subscriptionmanager/service/SubscriptionInfoDAO.java
-./History/HistoryManager/src/main/java/eu/neclab/ngsildbroker/historymanager/repository/HistoryDAO.java
-./Storage/StorageManager/src/main/java/eu/neclab/ngsildbroker/storagemanager/config/JdbcConfig.java
-./Storage/StorageManager/src/main/java/eu/neclab/ngsildbroker/storagemanager/repository/EntityStorageReaderDAO.java
-./Storage/StorageManager/src/main/java/eu/neclab/ngsildbroker/storagemanager/repository/StorageWriterDAO.java
+* eu.neclab.ngsildbroker.commons.storage.StorageReaderDAO.java
+* eu.neclab.ngsildbroker.entityhandler.services
+* * EntityInfoDAO.java
+* * StorageWriterDAO.java
+* eu.neclab.ngsildbroker.subscriptionmanager.service.SubscriptionInfoDAO.java
+* eu.neclab.ngsildbroker.historymanager.repository.HistoryDAO.java
+* eu.neclab.ngsildbroker.storagemanager.config.JdbcConfig.java
+* eu.neclab.ngsildbroker.storagemanager.repository.EntityStorageReaderDAO.java
+* eu.neclab.ngsildbroker.storagemanager.repository.StorageWriterDAO.java
