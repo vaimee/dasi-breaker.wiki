@@ -10,7 +10,7 @@ Discussion and report on NGSI-LD
 * * JdbcConfig.java
 
 **WRITE**
-* eu.neclab.ngsildbroker.entityhandler.services (_eu.neclab.ngsildbroker.storagemanager.repository_)
+* eu.neclab.ngsildbroker.storagemanager.repository (_eu.neclab.ngsildbroker.entityhandler.services_)
 * * **StorageWriterDAO.java**
 
 **READ**
