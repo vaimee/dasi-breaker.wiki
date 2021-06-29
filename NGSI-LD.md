@@ -15,10 +15,10 @@ Discussion and report on NGSI-LD
 * * **StorageWriterDAO.java**
 
 **READ**
-* eu.neclab.ngsildbroker.storagemanager.repository
-* * **EntityStorageReaderDAO.java**
 * eu.neclab.ngsildbroker.commons.storage
 * * **StorageReaderDAO.java**
+* eu.neclab.ngsildbroker.storagemanager.repository
+* * **EntityStorageReaderDAO.java**
 * eu.neclab.ngsildbroker.entityhandler.services
 * * EntityInfoDAO.java
 * eu.neclab.ngsildbroker.subscriptionmanager.service
